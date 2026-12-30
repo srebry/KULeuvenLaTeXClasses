@@ -12,8 +12,8 @@
    }
 \DeclareOption{nophoto}{
    \renewcommand{\thephoto}{}
-   \renewcommand{\theemailaddress}{}
-   \renewcommand{\photohere}{\beginu{tabular}{@{}r@{}}
+%   \renewcommand{\theemailaddress}{}
+   \renewcommand{\photohere}{\begin{tabular}{@{}r@{}}
    		\usebox{\photobox}
    \end{tabular}}
    }
@@ -36,8 +36,8 @@
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{sciposter}}
 \ExecuteOptions{photo,portrait,kulak,nobackground} %standaardopties
 \ProcessOptions\relax
-\LoadClass{sciposter}
 \RequirePackage{xcolor}
+\LoadClass{sciposter}
 \RequirePackage{KULkleuren}
 \RequirePackage{graphicx}
 \newlength{\eenheid}
