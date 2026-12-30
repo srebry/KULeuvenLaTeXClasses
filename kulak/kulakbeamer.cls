@@ -43,6 +43,15 @@
   \renewcommand{\Titlepage}{\includegraphics[width=\paperwidth,height=\paperheight]{kuleuvenBruggeTitlepage}}
     \renewcommand{\Logo}{\includegraphics[height=.8cm]{kuleuvenBruggeLogo}}
   }
+
+% Geen verspringende getallen wanneer aantal cijfers verandert
+\setbeamertemplate{page number in head/foot}[framenumber]
+
+% Totaal aantal frames
+\DeclareOptionBeamer{totalframes}{
+  \setbeamertemplate{page number in head/foot}[totalframenumber]
+}
+
 \newcommand{\outlineTitle}{Outline}
 \DeclareOptionBeamer{outline}{
 \setbeamerfont{section number projected}{series=\mdseries}
@@ -182,7 +191,7 @@
 \defbeamertemplate*{footline}{body}
 {\hypersetup{linkcolor=KULwit}
 \hspace{.085\paperheight}
-\raisebox{8.3pt}{\color{KULwit}\scriptsize\hspace{11pt} \insertframenumber\ \(\cdot\) \insertshorttitle\ \(\cdot\) \secname}
+\raisebox{8.3pt}{\color{KULwit}\scriptsize\hspace{11pt} \usebeamertemplate{page number in head/foot}\ \(\cdot\) \insertshorttitle\ \(\cdot\) \secname}
 
 }	
 
