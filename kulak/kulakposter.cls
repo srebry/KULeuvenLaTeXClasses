@@ -36,8 +36,8 @@
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{sciposter}}
 \ExecuteOptions{photo,portrait,kulak,nobackground} %standaardopties
 \ProcessOptions\relax
-\LoadClass{sciposter}
 \RequirePackage{xcolor}
+\LoadClass{sciposter}
 \RequirePackage{KULkleuren}
 \RequirePackage{graphicx}
 \newlength{\eenheid}
