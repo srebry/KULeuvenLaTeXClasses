@@ -12,8 +12,8 @@
    }
 \DeclareOption{nophoto}{
    \renewcommand{\thephoto}{}
-   \renewcommand{\theemailaddress}{}
-   \renewcommand{\photohere}{\beginu{tabular}{@{}r@{}}
+%   \renewcommand{\theemailaddress}{}
+   \renewcommand{\photohere}{\begin{tabular}{@{}r@{}}
    		\usebox{\photobox}
    \end{tabular}}
    }
